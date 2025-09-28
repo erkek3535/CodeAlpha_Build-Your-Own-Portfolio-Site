@@ -1,0 +1,40 @@
+🚀 PORTFOLIO DEPLOYMENT INSTRUCTIONS
+
+=== GITHUB PAGES (RECOMMENDED) ===
+
+1. Go to GitHub.com and create new repository
+2. Name it: "portfolio-website" or "your-name-portfolio"  
+3. Make it PUBLIC (required for free accounts)
+4. Upload all files from this folder to the repository
+5. Go to Settings > Pages
+6. Select "Deploy from branch" > "main"
+7. Wait 2-3 minutes
+8. Your site will be live at: https://your-username.github.io/repository-name
+
+=== NETLIFY (FASTER) ===
+
+1. Go to Netlify.com and sign up (free)
+2. Click "Add new site" > "Deploy manually"
+3. Drag and drop ALL files from this folder
+4. Wait 1-2 minutes
+5. Your site will be live at: https://random-name.netlify.app
+
+=== FILES TO UPLOAD ===
+✅ index.html
+✅ css/ folder
+✅ js/ folder  
+✅ assets/ folder
+✅ README.md
+
+=== IMPORTANT NOTES ===
+- Upload ALL files and folders
+- Keep the folder structure intact
+- Wait a few minutes after deployment
+- Test on mobile and desktop
+
+=== YOUR CONTACT INFO ===
+Email: alimuraterkek35@gmail.com
+GitHub: https://github.com/erkek3535
+
+Good luck! 🎉
+
